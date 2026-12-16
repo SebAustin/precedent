@@ -1,6 +1,6 @@
 # Demo video v3: show a Decision's whole life
 
-Status: ready-for-agent
+Status: resolved (approved 2026-12-16)
 
 ## Problem Statement
 
